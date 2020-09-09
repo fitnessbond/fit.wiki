@@ -1,0 +1,5 @@
+Healthy eating is one of the best things you can do to prevent and control health problems such as heart disease, high blood pressure, type 2 diabetes, and some types of cancer.
+
+**[Claire Thomas Diet and Workout](https://www.fitnesstipblog.com/claire-p-thomas-diet-and-workout-plan/)**
+
+Initially, we have to recollect that nourishments and supplements are not eaten in seclusion. Accordingly, it's critical to concentrate on the general dietary example, as opposed to simply focusing in on singular supplements. There are numerous ways we can eat to help our wellbeing and every one of them are straightforward minor departure from a typical dietary topic. This incorporates: eating a dietary example dependent on insignificantly prepared nourishments with a lot of vegetables and organic product. Counting some entire grains, instead of refined grains; vegetables; nuts; seeds; and different wellsprings of sound fats, for example, slick fish. It might likewise contain non-prepared lean meats or poultry as well as dairy.
